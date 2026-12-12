@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+sqlalchemy>=2.0
+pyjwt
+httpx
+python-multipart
+tzdata
+pywebpush
+numpy
+opencv-python-headless
+pytest
+# Only needed on the edge box (detector). Installs PyTorch, ~2GB:
+# ultralytics

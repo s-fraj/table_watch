@@ -1,0 +1,8 @@
+# Automatic HTTPS (Let's Encrypt) for $DOMAIN. DNS for the domain must point at this server.
+{$DOMAIN} {
+	encode gzip
+	# /metrics is for you only: block it publicly (or use TW_METRICS_TOKEN and scrape from inside)
+	@internal path /metrics
+	respond @internal 404
+	reverse_proxy app:8000
+}

@@ -1,0 +1,8 @@
+[Unit]
+Description=TableWatch backup
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/tablewatch
+Environment=BACKUP_DIR=/var/backups/tablewatch
+Environment=PG_DOCKER_SERVICE=db
+ExecStart=/opt/tablewatch/scripts/backup.sh

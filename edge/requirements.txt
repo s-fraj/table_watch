@@ -1,0 +1,4 @@
+httpx
+numpy
+opencv-python-headless
+# The AI (installed by install.sh unless --no-ai):  ultralytics  (+ PyTorch)

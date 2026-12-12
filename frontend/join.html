@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>TableWatch · Staff</title>
+  <meta name="theme-color" content="#2753d6">
+  <link rel="icon" href="icon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap" style="max-width:560px">
+  <div class="bar"><span class="brand">TableWatch</span><span class="spacer"></span><span class="muted small" id="who"></span></div>
+  <div id="err" class="err"></div>
+  <div class="card" id="pushbox" style="margin-top:4px">
+    <b>Get alerts on this phone</b>
+    <p class="muted small" id="pushmsg">Tap the button so you're told when a table needs you, even with the screen off.</p>
+    <button class="primary" id="pushbtn">Enable alerts</button>
+  </div>
+  <div class="card" id="shiftbox" style="margin-top:12px"><label class="chk" style="font-size:1rem"><input type="checkbox" id="shift"> I'm on shift (get alerts)</label>
+    <div class="muted small" id="mysec"></div></div>
+  <div class="card"><h2>Needs attention</h2><div id="todo"><p class="muted">Loading…</p></div></div>
+  <div class="card"><h2>Alerts</h2><ul class="alerts" id="notes"></ul></div>
+</div>
+<script src="join.js"></script>
+</body>
+</html>
